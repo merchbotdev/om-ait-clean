@@ -1,0 +1,20 @@
+[33m80b5047c[m[33m ([m[1;31mupstream/main[m[33m, [m[1;31mupstream/HEAD[m[33m)[m Merge pull request #2040 from escapade-mckv/fix-mcps-not-registered
+[33m221d0bbc[m fix suna config load
+[33m74bb9f27[m update CONTRIBUTING.md
+[33me7be9564[m update CONTRIBUTING.md
+[33m397d17b1[m[33m ([m[1;31morigin/v10-NEW-REDIS-NO-PLAYBOOK-2025[m[33m)[m ui/ux
+[33m654839ed[m Update docker-compose.yml
+[33ma318af5f[m Remove commented REDIS_URL from docker-compose
+[33m9ab27223[m fix
+[33me4f66202[m docs update v1 + Download Knowledge
+[33m3eea3f48[m Merge pull request #2036 from kubet/fix/nav-agents
+[33m22dde518[m fix: nav agents
+[33mfc002491[m seo
+[33m74e48b37[m Update hero-section.tsx
+[33m214d28d9[m fix
+[33m21ba1750[m Merge remote-tracking branch 'origin/v10-2025-NEW-BILLING-NO-PLAYBOOK-UPDATE-10-1-25' into v10-NEW-REDIS-NO-PLAYBOOK-2025
+[33m8ecff67c[m[33m ([m[1;31morigin/v10-2025-NEW-BILLING-NO-PLAYBOOK-UPDATE-10-1-25[m[33m)[m Merge pull request #2035 from KrishavRajSingh/main
+[33mc6ad6efa[m skeleton loaders
+[33m0327d2f6[m paginate threads
+[33m83874b73[m Merge pull request #2033 from KrishavRajSingh/main
+[33m88706d19[m wait for sandbox started sate
